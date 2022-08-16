@@ -1,1 +1,6 @@
-Database Table들의 이미지를 업로드 합니다.
+
+### 간략한 설명
+* Solo Project에 필요한 Database Table들 입니다.
+* 
+
+### DB Tables 사진
