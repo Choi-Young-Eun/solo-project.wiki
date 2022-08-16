@@ -1,0 +1,1 @@
+Database Table들의 이미지를 업로드 합니다.
