@@ -10,5 +10,5 @@
 ### 2. 특정 타입에 맞는 회원 조회
  * 요청 시, parameter로 type을 받아서 그에 맞는 회원들을 Member 테이블에서 조회합니다.
 <img width="947" alt="api3" src="https://user-images.githubusercontent.com/71817230/185054718-de020cf9-f22d-4d46-9333-925ec4020e39.png">
- * Response의 Body 부분 예시입니다.
+* Response의 Body 부분 예시입니다.
 <img width="847" alt="api4" src="https://user-images.githubusercontent.com/71817230/185054720-2ca3feff-3f2c-414f-b378-4a9dd9435e9e.png">
